@@ -40,6 +40,10 @@
 #endif
 // face detect
 #include "gpupixel/face_detector/face_detector.h"
+#include "gpupixel/pose_detector/pose_detector.h"
+#include "gpupixel/pose_detector/wave_gesture.h"
+// ios_pose_detector.h is not part of the public iOS package yet.
+// #include "gpupixel/pose_detector/ios_pose_detector.h"
 
 // base filters
 #include "gpupixel/filter/filter.h"

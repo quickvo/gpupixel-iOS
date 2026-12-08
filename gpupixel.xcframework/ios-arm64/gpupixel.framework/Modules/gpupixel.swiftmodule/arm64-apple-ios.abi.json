@@ -17724,6 +17724,396 @@
           },
           {
             "kind": "Var",
+            "name": "handleBGRABuffer",
+            "printedName": "handleBGRABuffer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(((CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "((CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CVBuffer",
+                            "printedName": "CoreVideo.CVBuffer",
+                            "usr": "c:@T@CVBufferRef"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "FilterVideoRotation",
+                            "printedName": "gpupixel.FilterVideoRotation",
+                            "usr": "s:8gpupixel19FilterVideoRotationO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvp",
+            "mangledName": "$s8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvp",
+            "moduleName": "gpupixel",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(((CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "((CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "CVBuffer",
+                                "printedName": "CoreVideo.CVBuffer",
+                                "usr": "c:@T@CVBufferRef"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "FilterVideoRotation",
+                                "printedName": "gpupixel.FilterVideoRotation",
+                                "usr": "s:8gpupixel19FilterVideoRotationO"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvg",
+                "mangledName": "$s8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvg",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(((CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "((CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(CoreVideo.CVBuffer, gpupixel.FilterVideoRotation)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "CVBuffer",
+                                "printedName": "CoreVideo.CVBuffer",
+                                "usr": "c:@T@CVBufferRef"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "FilterVideoRotation",
+                                "printedName": "gpupixel.FilterVideoRotation",
+                                "usr": "s:8gpupixel19FilterVideoRotationO"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvs",
+                "mangledName": "$s8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvs",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvM",
+                "mangledName": "$s8gpupixel11FiterHandleC16handleBGRABufferySo11CVBufferRefa_AA19FilterVideoRotationOt_tcSgvM",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "externalLandmarksAuthoritative",
+            "printedName": "externalLandmarksAuthoritative",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvp",
+            "mangledName": "$s8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvp",
+            "moduleName": "gpupixel",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvg",
+                "mangledName": "$s8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvg",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvs",
+                "mangledName": "$s8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvs",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvM",
+                "mangledName": "$s8gpupixel11FiterHandleC30externalLandmarksAuthoritativeSbvM",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "landmarkTrust",
+            "printedName": "landmarkTrust",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8gpupixel11FiterHandleC13landmarkTrustSfvp",
+            "mangledName": "$s8gpupixel11FiterHandleC13landmarkTrustSfvp",
+            "moduleName": "gpupixel",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC13landmarkTrustSfvg",
+                "mangledName": "$s8gpupixel11FiterHandleC13landmarkTrustSfvg",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC13landmarkTrustSfvs",
+                "mangledName": "$s8gpupixel11FiterHandleC13landmarkTrustSfvs",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8gpupixel11FiterHandleC13landmarkTrustSfvM",
+                "mangledName": "$s8gpupixel11FiterHandleC13landmarkTrustSfvM",
+                "moduleName": "gpupixel",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "handleLocalBuffer",
             "printedName": "handleLocalBuffer",
             "children": [
@@ -18043,6 +18433,28 @@
           },
           {
             "kind": "Function",
+            "name": "releaseFilter",
+            "printedName": "releaseFilter()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8gpupixel11FiterHandleC13releaseFilteryyF",
+            "mangledName": "$s8gpupixel11FiterHandleC13releaseFilteryyF",
+            "moduleName": "gpupixel",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "process",
             "printedName": "process(buffer:rotaion:)",
             "children": [
@@ -18246,7 +18658,7 @@
           {
             "kind": "Function",
             "name": "processAsTexture",
-            "printedName": "processAsTexture(buffer:rotaion:mediaTime:landmarks:)",
+            "printedName": "processAsTexture(buffer:rotaion:mediaTime:landmarks:usedRot:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -18312,17 +18724,163 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
               }
             ],
             "declKind": "Func",
-            "usr": "s:8gpupixel11FiterHandleC16processAsTexture6buffer7rotaion9mediaTime9landmarksSbSo11CVBufferRefa_AA19FilterVideoRotationOSgSdSgSaySfGSgtF",
-            "mangledName": "$s8gpupixel11FiterHandleC16processAsTexture6buffer7rotaion9mediaTime9landmarksSbSo11CVBufferRefa_AA19FilterVideoRotationOSgSdSgSaySfGSgtF",
+            "usr": "s:8gpupixel11FiterHandleC16processAsTexture6buffer7rotaion9mediaTime9landmarks7usedRotSbSo11CVBufferRefa_AA19FilterVideoRotationOSgSdSgSaySfGSgSitF",
+            "mangledName": "$s8gpupixel11FiterHandleC16processAsTexture6buffer7rotaion9mediaTime9landmarks7usedRotSbSo11CVBufferRefa_AA19FilterVideoRotationOSgSdSgSaySfGSgSitF",
             "moduleName": "gpupixel",
             "declAttributes": [
               "Final",
               "AccessControl",
               "DiscardableResult",
               "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "processNV12AsTexture",
+            "printedName": "processNV12AsTexture(buffer:ycbcrParameters:rotaion:mediaTime:landmarks:usedRot:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CVBuffer",
+                "printedName": "CoreVideo.CVBuffer",
+                "usr": "c:@T@CVBufferRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UnsafePointer",
+                "printedName": "Swift.UnsafePointer<Swift.Float>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:SP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "gpupixel.FilterVideoRotation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FilterVideoRotation",
+                    "printedName": "gpupixel.FilterVideoRotation",
+                    "usr": "s:8gpupixel19FilterVideoRotationO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Double?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.Float]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.Float]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Float",
+                        "printedName": "Swift.Float",
+                        "usr": "s:Sf"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8gpupixel11FiterHandleC20processNV12AsTexture6buffer15ycbcrParameters7rotaion9mediaTime9landmarks7usedRotSbSo11CVBufferRefa_SPySfGAA19FilterVideoRotationOSgSdSgSaySfGSgSitF",
+            "mangledName": "$s8gpupixel11FiterHandleC20processNV12AsTexture6buffer15ycbcrParameters7rotaion9mediaTime9landmarks7usedRotSbSo11CVBufferRefa_SPySfGAA19FilterVideoRotationOSgSdSgSaySfGSgSitF",
+            "moduleName": "gpupixel",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setNextOutputBuffer",
+            "printedName": "setNextOutputBuffer(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreVideo.CVBuffer?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CVBuffer",
+                    "printedName": "CoreVideo.CVBuffer",
+                    "usr": "c:@T@CVBufferRef"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8gpupixel11FiterHandleC19setNextOutputBufferyySo11CVBufferRefaSgF",
+            "mangledName": "$s8gpupixel11FiterHandleC19setNextOutputBufferyySo11CVBufferRefaSgF",
+            "moduleName": "gpupixel",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
             ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
@@ -30099,141 +30657,162 @@
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
-      "kind": "IntegerLiteral",
-      "offset": 5537,
-      "length": 1,
-      "value": "0"
+      "kind": "BooleanLiteral",
+      "offset": 2291,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 10165,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
-      "kind": "IntegerLiteral",
-      "offset": 10190,
+      "offset": 2383,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 10215,
+      "offset": 6152,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8121,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13075,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13100,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13125,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 10221,
+      "offset": 13131,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 10427,
+      "offset": 13337,
       "length": 91,
       "value": "\"📷[GPUPixel][CAMERA] #%d %dx%d fmt=0x%08x rot=%d mediaTime=%.3f  ← 摄像头实时流\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 10884,
+      "offset": 13794,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 10909,
+      "offset": 13819,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 10934,
+      "offset": 13844,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 10940,
+      "offset": 13850,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11118,
+      "offset": 14028,
       "length": 183,
       "value": "\"🎬[GPUPixel][MOV] #\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11152,
+      "offset": 14062,
       "length": 3,
       "value": "\" via=\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11163,
+      "offset": 14073,
       "length": 1,
       "value": "\" \""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11168,
+      "offset": 14078,
       "length": 1,
       "value": "\"x\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11173,
+      "offset": 14083,
       "length": 3,
       "value": "\" fmt=0x\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "IntegerLiteral",
-      "offset": 11201,
+      "offset": 14111,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11205,
+      "offset": 14115,
       "length": 3,
       "value": "\" rot=\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11230,
+      "offset": 14140,
       "length": 9,
       "value": "\" mediaTime=\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11258,
+      "offset": 14168,
       "length": 6,
       "value": "\"%.3f\""
     },
     {
       "filePath": "\/Users\/snqu-587\/Desktop\/work\/quickvo\/sdk\/sdk_gpupixel\/gpupixel\/src\/iOS\/Filter\/Engine\/FiterHandle.swift",
       "kind": "StringLiteral",
-      "offset": 11277,
+      "offset": 14187,
       "length": 3,
       "value": "\"  ← 视频解码\/.mov\""
     },

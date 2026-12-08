@@ -665,10 +665,17 @@ public enum FilterVideoRotation : Swift::Int {
 }
 @objc @_inheritsConvenienceInitializers final public class FiterHandle : ObjectiveC::NSObject {
   final public var handleBuffer: (((CoreVideo::CVPixelBuffer, gpupixel::FilterVideoRotation)) -> Swift::Void)?
+  final public var handleBGRABuffer: (((CoreVideo::CVPixelBuffer, gpupixel::FilterVideoRotation)) -> Swift::Void)?
+  final public var externalLandmarksAuthoritative: Swift::Bool
+  final public var landmarkTrust: Swift::Float {
+    get
+    set
+  }
   final public var handleLocalBuffer: (((CoreVideo::CVPixelBuffer, gpupixel::FilterVideoRotation)) -> Swift::Void)?
   final public var currentRotation: gpupixel::FilterVideoRotation
   @objc deinit
   @objc override dynamic public init()
+  final public func releaseFilter()
 }
 extension gpupixel::FiterHandle {
   final public func process(buffer: CoreVideo::CVPixelBuffer, rotaion: gpupixel::FilterVideoRotation? = nil)
@@ -676,7 +683,10 @@ extension gpupixel::FiterHandle {
   @discardableResult
   final public func process(textureId: Swift::UInt32, width: Swift::Int, height: Swift::Int, textureType: Swift::Int = 0, rotaion: gpupixel::FilterVideoRotation? = nil, mediaTime: Swift::Double? = nil, landmarks: [Swift::Float]? = nil) -> Swift::Bool
   @discardableResult
-  final public func processAsTexture(buffer: CoreVideo::CVPixelBuffer, rotaion: gpupixel::FilterVideoRotation? = nil, mediaTime: Swift::Double? = nil, landmarks: [Swift::Float]? = nil) -> Swift::Bool
+  final public func processAsTexture(buffer: CoreVideo::CVPixelBuffer, rotaion: gpupixel::FilterVideoRotation? = nil, mediaTime: Swift::Double? = nil, landmarks: [Swift::Float]? = nil, usedRot: Swift::Int = 0) -> Swift::Bool
+  @discardableResult
+  final public func processNV12AsTexture(buffer: CoreVideo::CVPixelBuffer, ycbcrParameters: Swift::UnsafePointer<Swift::Float>, rotaion: gpupixel::FilterVideoRotation? = nil, mediaTime: Swift::Double? = nil, landmarks: [Swift::Float]? = nil, usedRot: Swift::Int) -> Swift::Bool
+  final public func setNextOutputBuffer(_ buffer: CoreVideo::CVPixelBuffer?)
   final public func processMovFrame(buffer: CoreVideo::CVPixelBuffer, preferredTransform: CoreFoundation::CGAffineTransform, mediaTime: Swift::Double? = nil)
   final public func warmup()
   final public func updateRotation(_ rotation: gpupixel::FilterVideoRotation)

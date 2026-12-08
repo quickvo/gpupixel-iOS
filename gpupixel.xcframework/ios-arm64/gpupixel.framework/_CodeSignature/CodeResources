@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/RTCBeautyFilter.h</key>
 		<data>
-		lTj5Jx1FnHyfzbrmoNJpmKG39dI=
+		40masZS5sryl0hIMew+NAjKqJyo=
 		</data>
 		<key>Headers/gpupixel-Swift.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/gpupixel.h</key>
 		<data>
-		15t5UO+B7Whr9aJB9jms2E3572A=
+		1GF9wNAyT0Ytla1CKGRLZImKSfo=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -22,27 +22,27 @@
 		</data>
 		<key>Modules/gpupixel.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		hEropAjdhn8w1hPG9z3GMUZ9D/E=
+		5IsFvQRTX6BkkyZsKKLyIAR0Gn8=
 		</data>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		FCNnYdOpJEAVN0hdqmi0pXC7kjc=
+		YGE1BOt7MhA0lDdM+D4kO0AGjrY=
 		</data>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		8Tkd7JermSgpKfmoK3B5KQ/fUPU=
+		qzvMPG6BhkEW2+63Uqr2Fv6O1rw=
 		</data>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		FaLvNiKmOkSL3i5nZVJ5HOta4IY=
+		RZaUQpkDhxYKhBzDFx7L56lKcjQ=
 		</data>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		8Tkd7JermSgpKfmoK3B5KQ/fUPU=
+		qzvMPG6BhkEW2+63Uqr2Fv6O1rw=
 		</data>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		cvBnHVFjB7rVYvMYG/U8G9bqqeY=
+		lMwhm9Gv21Kph6kV1OFHhFlD6TU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -132,10 +132,6 @@
 		<data>
 		uU0/WC6g9MYFHwzYW6Va6uqsf44=
 		</data>
-		<key>res/cook.gpres</key>
-		<data>
-		h16bMEuT60JcLRrnUTso/pKl1/w=
-		</data>
 		<key>res/cy_filter.gpres</key>
 		<data>
 		3CwOoUUHPOeg9m01VYl132mSLxk=
@@ -143,10 +139,6 @@
 		<key>res/cy_lash.gpres</key>
 		<data>
 		QhSRJxpwRLufheypG/g26bzEjvs=
-		</data>
-		<key>res/dogFace.gpres</key>
-		<data>
-		y7KDL6XzbP/g/kcherzdoA+8/Vc=
 		</data>
 		<key>res/eyeShadow_nx.gpres</key>
 		<data>
@@ -356,10 +348,6 @@
 		<data>
 		204RJBXSTwglxcIRYz8FMdXlAJA=
 		</data>
-		<key>res/shensui_filter.gpres</key>
-		<data>
-		gKlC76MgEBGzyZA6SbEEUVeD7dM=
-		</data>
 		<key>res/shensui_style/blusher.gpres</key>
 		<data>
 		CrfCNozj5cv/OvixH+ipqDUIabI=
@@ -379,10 +367,6 @@
 		<key>res/shensui_style/shadow.gpres</key>
 		<data>
 		+WxutRcT3x4T2C4KaMg9Ny/eOnw=
-		</data>
-		<key>res/strangeFace.gpres</key>
-		<data>
-		5KBzv1Bs2LSBc5XXOd53KC1STIk=
 		</data>
 		<key>res/sy_filter.gpres</key>
 		<data>
@@ -499,7 +483,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hvX1KfrLlUmCPDx+2f2gQ0zKdISkCyU484kRvHPjNAQ=
+			GPcIrr77OT5KbdHVPjv/cPGSeHOUxZM4joYZjfXbBg0=
 			</data>
 		</dict>
 		<key>Headers/gpupixel-Swift.h</key>
@@ -513,49 +497,49 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hS1R2bf4u7xMnAs1e9cjEoShq3+BujKV+FVFwWPHD/Y=
+			mBF4SY45heijrotAn5byHlYL3xZAYcoO4obyoC/0ubM=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VmBpEzv1ZJp7dwTCeXPOB4e0f65jB7+57Z32gwSnOyM=
+			67lHYSdeTlmN+3tFP025ldFM5Tm68kbA21mihdFfUyg=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VR14B/FAnYNgsiYn/WGvYR+2gZLNxjun2vyaRuX1Olc=
+			IgdTnSda8VPRjSjYAESav5XY/FKBimrPSc+JWCAh3RA=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oe+gNlChbohFW3/YRpowKLjqFkNZsB9LnMlk+uQ1emw=
+			dygPydgurDsRlLyjk/RPfcpiWsyODcg4+zQhPr/0Eq0=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jo+M3g9lt5tk+raycvlHctX97xbqhVim5o9TSERUGqE=
+			B+ppxy4agtaA+vYDT+290KUIcDV4zu52xjYB06rvfXU=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oe+gNlChbohFW3/YRpowKLjqFkNZsB9LnMlk+uQ1emw=
+			dygPydgurDsRlLyjk/RPfcpiWsyODcg4+zQhPr/0Eq0=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7+IXCZGZQz22Ugnz+qrkdCyB62AoKwZzUvabCNQEZl0=
+			w+tmK0GqX6djnJcpw/IDcTq5G9j4Bmrbacg2y8fAIq0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -712,13 +696,6 @@
 			1Dak2L4qSs0rLKC0WvDB8DXHp+8BRCzsshwpahcwxqk=
 			</data>
 		</dict>
-		<key>res/cook.gpres</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ij4YzKhG/bjRTwXBBsXFmesxTG2mVhvUsENe4cBNSX4=
-			</data>
-		</dict>
 		<key>res/cy_filter.gpres</key>
 		<dict>
 			<key>hash2</key>
@@ -731,13 +708,6 @@
 			<key>hash2</key>
 			<data>
 			xV9sfM0fus8NQOEjJ8R++bFqf+pMsa7+TkFzcsTC4Cw=
-			</data>
-		</dict>
-		<key>res/dogFace.gpres</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			6YRu9FC8yaIa8NRd45ULBJAo/uGdJfE2CTIU3yXlvAg=
 			</data>
 		</dict>
 		<key>res/eyeShadow_nx.gpres</key>
@@ -1104,13 +1074,6 @@
 			KADaCYx3itex8FKELHaSzz2A/tXt7wflTHI/fJDr2dA=
 			</data>
 		</dict>
-		<key>res/shensui_filter.gpres</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ZWrRzgwJJl9ciHn23lgAzTxzWlSqHPpe8NMuITBoOJU=
-			</data>
-		</dict>
 		<key>res/shensui_style/blusher.gpres</key>
 		<dict>
 			<key>hash2</key>
@@ -1144,13 +1107,6 @@
 			<key>hash2</key>
 			<data>
 			m9s4u7KsVUXE8qwImEUVIti5yLimQYkZNI/Ujv7ClLI=
-			</data>
-		</dict>
-		<key>res/strangeFace.gpres</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NRV0dnbvRjANPVySg9xnUnaEdnTkLre61UwIEuhGupY=
 			</data>
 		</dict>
 		<key>res/sy_filter.gpres</key>

@@ -118,7 +118,27 @@
                                rotation:(NSInteger)rotation
                               mediaTime:(double)mediaTime
                               landmarks:(nullable const float *)landmarks
-                          landmarkCount:(NSUInteger)landmarkCount;
+                          landmarkCount:(NSUInteger)landmarkCount
+                                usedRot:(NSInteger)usedRot;
+
+/// NV12 / 420f / 420v 双平面直入。Y、UV 绑成 GL 纹理后合成 RGBA，不再先转 BGRA。
+/// `ycbcrParameters` 为 8 个 float：coefficients(4) + scaleBias(4)。可为 NULL，此时按 BT.601 video range。
+- (BOOL)processNV12PixelBufferAsTexture:(CVPixelBufferRef)pixelBuffer
+                        ycbcrParameters:(nullable const float *)ycbcrParameters
+                               rotation:(NSInteger)rotation
+                              mediaTime:(double)mediaTime
+                              landmarks:(nullable const float *)landmarks
+                          landmarkCount:(NSUInteger)landmarkCount
+                                usedRot:(NSInteger)usedRot;
+
+/// 下一帧渲染进这块 BGRA。尺寸不符则忽略，输出仍走 NV12。
+- (void)setNextOutputBuffer:(nullable CVPixelBufferRef)pixelBuffer;
+
+/// 为 YES 时，即使没有关键点也不再跑库内检测。
+@property (nonatomic, assign) BOOL externalLandmarksAuthoritative;
+
+/// 调用方给出的关键点可信度，0~1。当前只保存，供后续效果门控。
+@property (nonatomic, assign) CGFloat landmarkTrust;
 
 - (void)setSpecialEffectsSink:(NSInteger )index;
 - (void)setLookupPath:(NSString *)path level:(CGFloat)level;
@@ -208,4 +228,25 @@
 /// Height of the last processed frame, or 0 if no frame has been processed yet.
 - (NSInteger)frameHeight;
 
+@end
+
+/// 一次人脸关键点检测的结果。`landmarks` 在对象存活期间有效。
+__attribute__((visibility("default")))
+@interface RTCFaceLandmarkResult : NSObject
+@property (nonatomic, readonly, nullable) const float *landmarks;
+@property (nonatomic, readonly) NSUInteger count;
+@property (nonatomic, readonly) NSInteger usedRotation;
+@property (nonatomic, readonly, getter=isEmpty) BOOL empty;
+@end
+
+/// 独立的人脸关键点检测。与滤镜链内的检测器不是同一个实例。
+__attribute__((visibility("default")))
+@interface RTCFaceLandmarkDetector : NSObject
+/// 调用方保留的检测长边上限。此处不再按它预缩小，长边缩到数百像素会让关键点向内收缩。
+/// 真正的缩放在 FaceDetector 内，且只在长边超过 1280 时发生。
+@property (nonatomic, assign) NSInteger maxDetectLongSide;
+- (nonnull RTCFaceLandmarkResult *)detectInPixelBuffer:(CVPixelBufferRef)pixelBuffer
+                                  hintRotation:(NSInteger)hintRotation
+    NS_SWIFT_NAME(detect(in:hintRotation:));
+- (void)reset;
 @end
