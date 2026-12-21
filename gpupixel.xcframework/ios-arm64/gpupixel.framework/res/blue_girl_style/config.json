@@ -1,0 +1,16 @@
+{
+  "id": "blue_girl",
+  "name": "蓝调",
+  "hsb": {
+    "enabled": true,
+    "brightness": 1.1,
+    "saturation": 1.1
+  },
+  "layers": [
+    { "type": "blusher", "file": "blusher.gpres", "blendScale": 0.8 },
+    { "type": "shadow", "file": "eyeshadow.gpres", "blendScale": 0.64 },
+    { "type": "lookup", "file": "filter.gpres" },
+    { "type": "brow", "file": "brow.gpres", "blendScale": 0.8 },
+    { "type": "lipstick", "file": "lip.gpres", "blendScale": 0.8 }
+  ]
+}

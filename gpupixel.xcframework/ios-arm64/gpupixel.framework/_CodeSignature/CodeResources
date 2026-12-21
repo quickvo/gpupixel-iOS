@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/gpupixel.h</key>
 		<data>
-		1GF9wNAyT0Ytla1CKGRLZImKSfo=
+		Djc3KO2+m48yyp1ovwboWeqlcUg=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Modules/gpupixel.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		5IsFvQRTX6BkkyZsKKLyIAR0Gn8=
+		u+tC9jTJqoIIcnLRweg28qAbtxQ=
 		</data>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		lMwhm9Gv21Kph6kV1OFHhFlD6TU=
+		qPW3XIQJ+vowyFxphvvjSu4Ixjw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -55,6 +55,30 @@
 		<key>models/face_det.mars_model</key>
 		<data>
 		uMDQ8N2x/IyXOflu3bPSGtIWFMA=
+		</data>
+		<key>res/blue_girl_style/blusher.gpres</key>
+		<data>
+		8rNDpmG2UXpabI3hdy+Bm3Qx/VI=
+		</data>
+		<key>res/blue_girl_style/brow.gpres</key>
+		<data>
+		xgsuKjH0gDMnyJk7AglX4iwsiv4=
+		</data>
+		<key>res/blue_girl_style/config.json</key>
+		<data>
+		zHeBFYRZe30y+cP6RFp3AV0RUjA=
+		</data>
+		<key>res/blue_girl_style/eyeshadow.gpres</key>
+		<data>
+		h7/heezcSd4+u83S4Gd1x7bxhSs=
+		</data>
+		<key>res/blue_girl_style/filter.gpres</key>
+		<data>
+		3CwOoUUHPOeg9m01VYl132mSLxk=
+		</data>
+		<key>res/blue_girl_style/lip.gpres</key>
+		<data>
+		twX8BaLJEFDk4XLXNZZ68HWjdts=
 		</data>
 		<key>res/blusher.gpres</key>
 		<data>
@@ -132,6 +156,34 @@
 		<data>
 		uU0/WC6g9MYFHwzYW6Va6uqsf44=
 		</data>
+		<key>res/chunyu_style.zip</key>
+		<data>
+		x43pAs2xqCDM5XiuwDl3bDmhNWc=
+		</data>
+		<key>res/chunyu_style/blusher.gpres</key>
+		<data>
+		8rNDpmG2UXpabI3hdy+Bm3Qx/VI=
+		</data>
+		<key>res/chunyu_style/config.json</key>
+		<data>
+		LF9HRIai8jIGrxld6/LABO5anPE=
+		</data>
+		<key>res/chunyu_style/eyeshadow.gpres</key>
+		<data>
+		lW+j792TRKGBRJ+XDw2I8JWSk9I=
+		</data>
+		<key>res/chunyu_style/filter.gpres</key>
+		<data>
+		3CwOoUUHPOeg9m01VYl132mSLxk=
+		</data>
+		<key>res/chunyu_style/lash.gpres</key>
+		<data>
+		QhSRJxpwRLufheypG/g26bzEjvs=
+		</data>
+		<key>res/chunyu_style/lip.gpres</key>
+		<data>
+		whthqMzqTFv0hlBkjmmGIWChkik=
+		</data>
 		<key>res/cy_filter.gpres</key>
 		<data>
 		3CwOoUUHPOeg9m01VYl132mSLxk=
@@ -192,6 +244,34 @@
 		<data>
 		lW+j792TRKGBRJ+XDw2I8JWSk9I=
 		</data>
+		<key>res/eyes_shine_style/blusher.gpres</key>
+		<data>
+		IAimBef9IvuVJeu+4pI8Pj5yQKw=
+		</data>
+		<key>res/eyes_shine_style/config.json</key>
+		<data>
+		7NJOVUmeJh8P8lAjrjMNaChZFQ0=
+		</data>
+		<key>res/eyes_shine_style/eyeshadow.gpres</key>
+		<data>
+		kx9Df3LnqpYrMIGMmOKlYOZJLns=
+		</data>
+		<key>res/eyes_shine_style/filter.gpres</key>
+		<data>
+		bl/oraSVgwnQkbvmoDZ49sLu4rE=
+		</data>
+		<key>res/eyes_shine_style/glitter.gpres</key>
+		<data>
+		mJW/R9idbRgprXujeCES/ZtYsD0=
+		</data>
+		<key>res/eyes_shine_style/lash.gpres</key>
+		<data>
+		bPX1V1wwFlNANUOEhSF//N8Xai8=
+		</data>
+		<key>res/eyes_shine_style/lip.gpres</key>
+		<data>
+		sF6S0QWe+QCgn9B6BzNCL3kA5ok=
+		</data>
 		<key>res/eyesface_line.gpres</key>
 		<data>
 		Qge/QVjjZJsjIorqFKGmuPEtWB0=
@@ -203,6 +283,10 @@
 		<key>res/hanxi_style/brow.gpres</key>
 		<data>
 		adURgWra+zX2UoJ4PbirIgb+F4s=
+		</data>
+		<key>res/hanxi_style/config.json</key>
+		<data>
+		lUGuEHnYsE+KMCj90OfnfkQNsio=
 		</data>
 		<key>res/hanxi_style/default_lips.gpres</key>
 		<data>
@@ -356,6 +440,10 @@
 		<data>
 		7OnhVWMBbcfxKIfeMyDuQKzT13o=
 		</data>
+		<key>res/shensui_style/config.json</key>
+		<data>
+		5iO0eCG2Y/Du11DM13kUgugktvs=
+		</data>
 		<key>res/shensui_style/filter.gpres</key>
 		<data>
 		gKlC76MgEBGzyZA6SbEEUVeD7dM=
@@ -367,6 +455,54 @@
 		<key>res/shensui_style/shadow.gpres</key>
 		<data>
 		+WxutRcT3x4T2C4KaMg9Ny/eOnw=
+		</data>
+		<key>res/shenyan_style/blusher.gpres</key>
+		<data>
+		8rNDpmG2UXpabI3hdy+Bm3Qx/VI=
+		</data>
+		<key>res/shenyan_style/config.json</key>
+		<data>
+		ti3c/PSewOMn8IDhF++sq7+GyI4=
+		</data>
+		<key>res/shenyan_style/eyeshadow.gpres</key>
+		<data>
+		jIbwpDSgW9IMRyF+0/+O3PitlKM=
+		</data>
+		<key>res/shenyan_style/filter.gpres</key>
+		<data>
+		48Qo/oX8YiLKPj/rJc96nRh0Qqk=
+		</data>
+		<key>res/shenyan_style/lash.gpres</key>
+		<data>
+		4uAPIb/++6WSboBscisw3n6vPTE=
+		</data>
+		<key>res/shenyan_style/lip.gpres</key>
+		<data>
+		gu6U2YAZMN3JrhMh2nseXTxAFpI=
+		</data>
+		<key>res/small_murder_style/blusher.gpres</key>
+		<data>
+		8rNDpmG2UXpabI3hdy+Bm3Qx/VI=
+		</data>
+		<key>res/small_murder_style/config.json</key>
+		<data>
+		iUl53DCFu8eF3iPyl0rkiUOl/zg=
+		</data>
+		<key>res/small_murder_style/eyeshadow.gpres</key>
+		<data>
+		CTjh7yTdXoMqhwfI4VTSOEvQMkw=
+		</data>
+		<key>res/small_murder_style/filter.gpres</key>
+		<data>
+		bl/oraSVgwnQkbvmoDZ49sLu4rE=
+		</data>
+		<key>res/small_murder_style/lash.gpres</key>
+		<data>
+		iGNL9evq2rh1mXrRonp90aMUFDM=
+		</data>
+		<key>res/small_murder_style/lip.gpres</key>
+		<data>
+		XOD6mnVjxAqfZE2ovgnqWZhfSNQ=
 		</data>
 		<key>res/sy_filter.gpres</key>
 		<data>
@@ -391,6 +527,10 @@
 		<key>res/touxiang_style/brow.gpres</key>
 		<data>
 		7OnhVWMBbcfxKIfeMyDuQKzT13o=
+		</data>
+		<key>res/touxiang_style/config.json</key>
+		<data>
+		dDZIFcSeoWmYsyIVAkWT9pafE0A=
 		</data>
 		<key>res/touxiang_style/default_lut.gpres</key>
 		<data>
@@ -424,6 +564,10 @@
 		<data>
 		adURgWra+zX2UoJ4PbirIgb+F4s=
 		</data>
+		<key>res/xuemei_style/config.json</key>
+		<data>
+		gXCqhQJOsjJI0XpXY7OkQFFZFzo=
+		</data>
 		<key>res/xuemei_style/eyeshadow.gpres</key>
 		<data>
 		TW1C6iRyVal9Msj5rKP80Y0EI8w=
@@ -447,6 +591,14 @@
 		<key>res/yaguang_style/brow.gpres</key>
 		<data>
 		5QkauKyQI4r334RSvOyf5Vf+SaE=
+		</data>
+		<key>res/yaguang_style/config.json</key>
+		<data>
+		wSxqjZWGB1BNqC5cjeahgKYyuNY=
+		</data>
+		<key>res/yaguang_style/filter.gpres</key>
+		<data>
+		3CwOoUUHPOeg9m01VYl132mSLxk=
 		</data>
 		<key>res/yaguang_style/lip.gpres</key>
 		<data>
@@ -497,14 +649,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mBF4SY45heijrotAn5byHlYL3xZAYcoO4obyoC/0ubM=
+			zEsZQp6Z8M2nvrfHcxJTO+dDDhujGYCtVw9DFYeY6eU=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			67lHYSdeTlmN+3tFP025ldFM5Tm68kbA21mihdFfUyg=
+			/RjZDwKxc2/MfNjwdihvbxVHREvv+RqGYf5qyxy9ZCY=
 			</data>
 		</dict>
 		<key>Modules/gpupixel.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -539,7 +691,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			w+tmK0GqX6djnJcpw/IDcTq5G9j4Bmrbacg2y8fAIq0=
+			1USYjMdfxX76GzK7DJwojObsNiYle3EL4sRU3gjHhWg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -561,6 +713,48 @@
 			<key>hash2</key>
 			<data>
 			9Fi5Be2pYizf6fyx1jIPIuyw6i6g4YI9m6ujOlqz8XY=
+			</data>
+		</dict>
+		<key>res/blue_girl_style/blusher.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			At8/EJlt8FiRtvq4qhD2T/xdM1IEjLAAY6bckK+U+Y8=
+			</data>
+		</dict>
+		<key>res/blue_girl_style/brow.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			FbPA3zTswMx+nCk6u9rIcEmZNvb0jhkUIXJjzWT8FFw=
+			</data>
+		</dict>
+		<key>res/blue_girl_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			QOUa7cTlidtOQc0X/gvdJK7szHGTlM2wbngwvL2fEPo=
+			</data>
+		</dict>
+		<key>res/blue_girl_style/eyeshadow.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8qA3Kiuag3vp0bOUWgDZlOKf816Qmgq5oDDK8RBtP8I=
+			</data>
+		</dict>
+		<key>res/blue_girl_style/filter.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			X29imUrQ0z7gvINypFSxlg3y3jkTxTZ85K8zp4TcbwI=
+			</data>
+		</dict>
+		<key>res/blue_girl_style/lip.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			hZXun9yAxVkkBtmnJfwFGgTOqBgeuPbaelyLulkn4ow=
 			</data>
 		</dict>
 		<key>res/blusher.gpres</key>
@@ -696,6 +890,55 @@
 			1Dak2L4qSs0rLKC0WvDB8DXHp+8BRCzsshwpahcwxqk=
 			</data>
 		</dict>
+		<key>res/chunyu_style.zip</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PFqEH1ZVNVpxGqNWBIfttzWP1dLDtDgurIAMMkJmnKI=
+			</data>
+		</dict>
+		<key>res/chunyu_style/blusher.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			At8/EJlt8FiRtvq4qhD2T/xdM1IEjLAAY6bckK+U+Y8=
+			</data>
+		</dict>
+		<key>res/chunyu_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xNdVJ/4BL4waB9S5/2H/Aivgm7EFKkdn09euMOGCRtA=
+			</data>
+		</dict>
+		<key>res/chunyu_style/eyeshadow.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			K3/Y4xywgBL1+iqo8eIshT1CsN9ZmXYPPVT9+shY1Po=
+			</data>
+		</dict>
+		<key>res/chunyu_style/filter.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			X29imUrQ0z7gvINypFSxlg3y3jkTxTZ85K8zp4TcbwI=
+			</data>
+		</dict>
+		<key>res/chunyu_style/lash.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xV9sfM0fus8NQOEjJ8R++bFqf+pMsa7+TkFzcsTC4Cw=
+			</data>
+		</dict>
+		<key>res/chunyu_style/lip.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			tAB1ktrTGup/fdI7i60v8x/Tm9Wbk+scEgU0PttWJSk=
+			</data>
+		</dict>
 		<key>res/cy_filter.gpres</key>
 		<dict>
 			<key>hash2</key>
@@ -801,6 +1044,55 @@
 			K3/Y4xywgBL1+iqo8eIshT1CsN9ZmXYPPVT9+shY1Po=
 			</data>
 		</dict>
+		<key>res/eyes_shine_style/blusher.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			kUo9Ax0/8WsD0m8VwDOxT7YAr88kehadX+oTrdZcl98=
+			</data>
+		</dict>
+		<key>res/eyes_shine_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8SsypsKFsewBMzw1UPm9UdOjq4LDu61HTEGl5YzgvOk=
+			</data>
+		</dict>
+		<key>res/eyes_shine_style/eyeshadow.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+IcKkMLhwn7bhWU7YOxequeqAIKtHKDdEnMGDS+XxFg=
+			</data>
+		</dict>
+		<key>res/eyes_shine_style/filter.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ENRsXogZl9LhzfAB5pmCJq13SSx2WIcjGQz5FWx4BAg=
+			</data>
+		</dict>
+		<key>res/eyes_shine_style/glitter.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6FaKn22VmzDltxP3b9FrlTwpemxH4iUE3gZ2i8lTJLo=
+			</data>
+		</dict>
+		<key>res/eyes_shine_style/lash.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			vlRcHkxDqgBe5F0DxL/wrSAr+pegQw9QJH2qNet6CuA=
+			</data>
+		</dict>
+		<key>res/eyes_shine_style/lip.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			wEcII4gFYcQWDyNEFWIwp1RWun7cNRexzgaYqNPxhdI=
+			</data>
+		</dict>
 		<key>res/eyesface_line.gpres</key>
 		<dict>
 			<key>hash2</key>
@@ -820,6 +1112,13 @@
 			<key>hash2</key>
 			<data>
 			8AtoPtIQqyY8m9gJOeFX0wN4sF7H38so/mCqFmTn9ew=
+			</data>
+		</dict>
+		<key>res/hanxi_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			hKbvRg1q/ZGPFpEfh+WD1nBPj5/ohS9Q+qWaCh7RkPA=
 			</data>
 		</dict>
 		<key>res/hanxi_style/default_lips.gpres</key>
@@ -1088,6 +1387,13 @@
 			ZpLYoVB07EMF7bEtmlA1O/fdWVq2eGHtVwYYyQ+VXZY=
 			</data>
 		</dict>
+		<key>res/shensui_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			5E1C6a+6qBrEY9lpFg9QFTMFlhLJG8AFfzII0hiOyHY=
+			</data>
+		</dict>
 		<key>res/shensui_style/filter.gpres</key>
 		<dict>
 			<key>hash2</key>
@@ -1107,6 +1413,90 @@
 			<key>hash2</key>
 			<data>
 			m9s4u7KsVUXE8qwImEUVIti5yLimQYkZNI/Ujv7ClLI=
+			</data>
+		</dict>
+		<key>res/shenyan_style/blusher.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			At8/EJlt8FiRtvq4qhD2T/xdM1IEjLAAY6bckK+U+Y8=
+			</data>
+		</dict>
+		<key>res/shenyan_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/+TLUOq9P8Pwzo1s1t2zUoBDA7HNpKpKx0iFwfHE/8Y=
+			</data>
+		</dict>
+		<key>res/shenyan_style/eyeshadow.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			zlZpE0LsKB1X4wzsADcly1KPlvb3vXQExjwdlP2tjzM=
+			</data>
+		</dict>
+		<key>res/shenyan_style/filter.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0jotkIv+E0A9Av4lVFfJ1qX13J8vZkYKI69v8fkN9eo=
+			</data>
+		</dict>
+		<key>res/shenyan_style/lash.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			K2APpp/NTYH9eit3bn7rTyqsBb1N1H7gNMDAENCoG0c=
+			</data>
+		</dict>
+		<key>res/shenyan_style/lip.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			oFNjnjgzKauL20APn3AE6JBSvYSViEnCtlDmsqUI+X0=
+			</data>
+		</dict>
+		<key>res/small_murder_style/blusher.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			At8/EJlt8FiRtvq4qhD2T/xdM1IEjLAAY6bckK+U+Y8=
+			</data>
+		</dict>
+		<key>res/small_murder_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			L5r5pOZsNyDEBXZkxGF0qylldcx4579HkQ78LSVB0X8=
+			</data>
+		</dict>
+		<key>res/small_murder_style/eyeshadow.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			JoEm5J073QGc72iKl8lyWAW7A9dQBRRb7URmEJOE3Y4=
+			</data>
+		</dict>
+		<key>res/small_murder_style/filter.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ENRsXogZl9LhzfAB5pmCJq13SSx2WIcjGQz5FWx4BAg=
+			</data>
+		</dict>
+		<key>res/small_murder_style/lash.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			x23GB8nWIWDNSqhNyBDw0n0yHT9D0TokibqOxnYvCnE=
+			</data>
+		</dict>
+		<key>res/small_murder_style/lip.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			HqC/+VN23dTJFNYkVhudvjTTLFq4Sjo42x3KnpKuI9w=
 			</data>
 		</dict>
 		<key>res/sy_filter.gpres</key>
@@ -1149,6 +1539,13 @@
 			<key>hash2</key>
 			<data>
 			ZpLYoVB07EMF7bEtmlA1O/fdWVq2eGHtVwYYyQ+VXZY=
+			</data>
+		</dict>
+		<key>res/touxiang_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			12mG7o/Q+5yQgWfdooe/z+oI2O7T9DfoDdet4pDwOrk=
 			</data>
 		</dict>
 		<key>res/touxiang_style/default_lut.gpres</key>
@@ -1207,6 +1604,13 @@
 			8AtoPtIQqyY8m9gJOeFX0wN4sF7H38so/mCqFmTn9ew=
 			</data>
 		</dict>
+		<key>res/xuemei_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			rnv61K2NNwY2Za+YrcvkSW1UT+8BuJKroYoLxSFtzT4=
+			</data>
+		</dict>
 		<key>res/xuemei_style/eyeshadow.gpres</key>
 		<dict>
 			<key>hash2</key>
@@ -1247,6 +1651,20 @@
 			<key>hash2</key>
 			<data>
 			uvXVMp2xrGItorx445ciHXQ36oE1ueXds0ad42bSOMM=
+			</data>
+		</dict>
+		<key>res/yaguang_style/config.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			b+eln4nhgGuD33fPAhabSy1034bggbyuvbmunzOfduc=
+			</data>
+		</dict>
+		<key>res/yaguang_style/filter.gpres</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			X29imUrQ0z7gvINypFSxlg3y3jkTxTZ85K8zp4TcbwI=
 			</data>
 		</dict>
 		<key>res/yaguang_style/lip.gpres</key>

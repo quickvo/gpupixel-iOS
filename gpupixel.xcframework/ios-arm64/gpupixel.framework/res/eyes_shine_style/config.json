@@ -1,0 +1,23 @@
+{
+  "id": "eyes_shine",
+  "name": "微闪",
+  "hsb": {
+    "enabled": true,
+    "brightness": 1.1,
+    "saturation": 1.1
+  },
+  "layers": [
+    { "type": "blusher", "file": "blusher.gpres", "blendScale": 0.8 },
+    { "type": "shadow", "file": "eyeshadow.gpres", "blendScale": 0.8 },
+    {
+      "type": "glitter",
+      "file": "glitter.gpres",
+      "blendScale": 0.8,
+      "blendMode": 0,
+      "alphaType": 1.0
+    },
+    { "type": "lash", "file": "lash.gpres", "blendScale": 0.8 },
+    { "type": "lookup", "file": "filter.gpres" },
+    { "type": "lipstick", "file": "lip.gpres", "blendScale": 0.8 }
+  ]
+}

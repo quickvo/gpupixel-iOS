@@ -1,0 +1,16 @@
+{
+  "id": "xuemei",
+  "name": "学妹",
+  "hsb": {
+    "enabled": true,
+    "brightness": 1.1,
+    "saturation": 1.1
+  },
+  "layers": [
+    { "type": "shadow", "file": "eyeshadow.gpres", "blendScale": 0.8 },
+    { "type": "lash", "file": "lash.gpres", "blendScale": 0.8 },
+    { "type": "lookup", "file": "filter.gpres" },
+    { "type": "brow", "file": "brow.gpres", "blendScale": 0.8 },
+    { "type": "lipstick", "file": "lip.gpres", "blendScale": 0.8 }
+  ]
+}

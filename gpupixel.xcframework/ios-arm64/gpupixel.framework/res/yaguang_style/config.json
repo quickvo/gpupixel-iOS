@@ -1,0 +1,16 @@
+{
+  "id": "yaguang",
+  "name": "雅光",
+  "hsb": {
+    "enabled": true,
+    "brightness": 1.1,
+    "saturation": 1.1
+  },
+  "layers": [
+    { "type": "blusher", "file": "blusher.gpres", "blendScale": 0.8 },
+    { "type": "shadow", "file": "shadow.gpres", "blendScale": 0.35 },
+    { "type": "lookup", "file": "filter.gpres" },
+    { "type": "brow", "file": "brow.gpres", "blendScale": 0.8 },
+    { "type": "lipstick", "file": "lip.gpres", "blendScale": 0.8 }
+  ]
+}

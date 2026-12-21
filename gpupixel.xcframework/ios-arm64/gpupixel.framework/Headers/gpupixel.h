@@ -148,8 +148,8 @@
 #include "gpupixel/filter/touxiang_filter.h"
 #include "gpupixel/filter/xuemei_filter.h"
 #include "gpupixel/filter/hanxi_filter.h"
-
-//#include "gpupixel/filter/blue_girl_filter.h"
+#include "gpupixel/filter/style_makeup_filter.h"
+#include "gpupixel/filter/blue_girl_filter.h"
 
 namespace gpupixel {
 

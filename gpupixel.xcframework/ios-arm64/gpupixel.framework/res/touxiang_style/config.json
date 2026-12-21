@@ -1,0 +1,17 @@
+{
+  "id": "touxiang",
+  "name": "头像感",
+  "hsb": {
+    "enabled": true,
+    "brightness": 1.1,
+    "saturation": 1.1
+  },
+  "layers": [
+    { "type": "blusher", "file": "blusher.gpres", "blendScale": 0.8 },
+    { "type": "shadow", "file": "eyeshadow.gpres", "blendScale": 0.8 },
+    { "type": "lash", "file": "lash.gpres", "blendScale": 0.8 },
+    { "type": "lookup", "file": "default_lut.gpres" },
+    { "type": "brow", "file": "brow.gpres", "blendScale": 0.8 },
+    { "type": "lipstick", "file": "lip_touxiang.gpres", "blendScale": 0.8 }
+  ]
+}
